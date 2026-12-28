@@ -21,7 +21,7 @@ flowchart LR
 3. **Augment:** add the matching text to the system prompt.
 4. **Generate:** send the prompt, chat history and question to the model.
 
-Each code block in [`simple_rag_chatbot.ipynb`](simple_rag_chatbot.ipynb) has a short explanation above it.
+Each code block in [`notebooks/simple_rag_chatbot.ipynb`](notebooks/simple_rag_chatbot.ipynb) has a short explanation above it.
 
 ## Run it
 
@@ -42,7 +42,7 @@ OPENAI_API_KEY=your-key-here
 Then open the notebook and run the cells from top to bottom:
 
 ```bash
-uv run jupyter lab simple_rag_chatbot.ipynb
+uv run jupyter lab notebooks/simple_rag_chatbot.ipynb
 ```
 
 The last code block opens the chat in your browser. The model name is set by `MODEL` near the top of the notebook; change it if your account uses a different model.
@@ -75,9 +75,10 @@ The last code block opens the chat in your browser. The model name is set by `MO
 ## Project structure
 
 ```
-simple_rag_chatbot.ipynb   The chatbot, explained step by step
-knowledge-base/            Markdown files: company, contracts, employees, products
-pyproject.toml, uv.lock    Python dependencies
+notebooks/
+  simple_rag_chatbot.ipynb   The chatbot, explained step by step
+knowledge-base/              Markdown files: company, contracts, employees, products
+pyproject.toml, uv.lock      Python dependencies
 ```
 
 ## Credits
